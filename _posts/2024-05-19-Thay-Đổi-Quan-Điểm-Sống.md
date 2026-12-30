@@ -21,7 +21,7 @@ Lên đại học, tôi bắt đầu xem những video về động lực, đặ
 
 ### Khi Đi Làm
 
-Sau khi ra trường, tôi đi làm Developer cho nhiều công ty IT. Nguyên tắc của của các công ty luôn là: công ty trả tiền để mình hoàn thành công việc, và công ty không thể chờ 10 giờ để bạn làm xong một task mà nó chỉ có deadline trong 1 giờ. Điều này buộc tôi phải làm việc ngoài giờ để kịp task và vẫn phải log 1 giờ để không bị đánh giá performance kém.
+Sau khi ra trường, tôi đi làm Developer cho nhiều công ty IT. Nguyên tắc của các công ty luôn là: công ty trả tiền để mình hoàn thành công việc, và công ty không thể chờ 10 giờ để bạn làm xong một task mà nó chỉ có deadline trong 1 giờ. Điều này buộc tôi phải làm việc ngoài giờ để kịp task và vẫn phải log 1 giờ để không bị đánh giá performance kém.
 
 Thông thường, nộp đơn vào 10 công ty, nếu 5 công ty không phản hồi, 2 công ty phỏng vấn trượt, và 3 công ty chấp nhận CV của bạn, đó đã là thành công. Đơn giản vì họ tìm ứng viên phù hợp nhất, không phải mình muốn vào công ty nào cũng được. Nhiều task tôi phải chấp nhận là mình làm dở và cần nhờ đồng nghiệp hay leader hỗ trợ.
 

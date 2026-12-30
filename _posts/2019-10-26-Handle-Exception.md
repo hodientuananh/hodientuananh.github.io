@@ -10,13 +10,13 @@ image: assets/images/2019-10-26-handle-exception/home.png
 ![alt text]({{ site.baseurl }}/assets/images/2019-10-26-handle-exception/home.png)
 ## Exceptions: Tất cả các exceptions hệ thống quăng ra.
 ### Checked: Các Exceptions được hệ thống quăng ra giúp chúng ta (quá trình compile time)
-Ví dụ: IOException, SQL Exception, …
+Ví dụ: IOException, SQLException, …
 ### Unchecked: Các Exceptions xuất hiện trong quá trình runtime.
-Ví dụ: NullPointerException, ClasscastException
+Ví dụ: NullPointerException, ClassCastException
 #### Handled: Theo business, những Exceptions nào sẽ được Handled để xử lý.
 Ví dụ: Khi đọc từ db không thấy record (EntityNotFoundException) nhưng business là insert mới vào nếu không có, khi này sẽ được handled.
-#### Unhanded: Khi không biết phải xử lý sao với exceptions, khi này sẽ throws Exceptions cho function cao hơn.
-##### Client: Lỗi thuộc về Client, lỗi này do input của người nhập sai format hoặc thông tin không phù hợp với Business.
+#### Unhandled: Khi không biết phải xử lý sao với exceptions, khi này sẽ throws Exceptions cho function cao hơn.
+##### Client: Lỗi thuộc về Client, lỗi này do input của người dùng nhập sai format hoặc thông tin không phù hợp với Business.
 Ví dụ: Input của người dùng nhập cmnd nhưng không tìm thấy cmnd trong db.
 ##### Server: Lỗi này thuộc về Server, lỗi này do xử lý của server không bị về mặt kỹ thuật.
 Ví dụ: Server từng có một file lưu thông tin về config (config), nhưng không tồn tại sau quá trình dev, khi đó file config không đọc được, lỗi IOException sẽ quăng ra.
@@ -51,23 +51,23 @@ Ref: https://www.restapitutorial.com/httpstatuscodes.html
     ]
 }
 ```
-## Rule 3: Luôn luôn thows exceptions và catch exceptions throws ra với log.error(described message)
+## Rule 3: Luôn luôn throws exceptions và catch exceptions throws ra với log.error(described message)
 Lý do log.error – debug issue của backend dễ dàng hơn.
 ```java
 try {
     Desktop desktop = Desktop.getDesktop();
     
     if (validUrl(url)) {// throw business exception
-        throw new UserInputIncorrectUrlExeption();
+        throw new UserInputIncorrectUrlException();
     } 
 
     desktop.browse(new URI(url));
-} catch (IOException | URISyntaxException | UserInputIncorrectUrlExeption e) {
+} catch (IOException | URISyntaxException | UserInputIncorrectUrlException e) {
     log.error("openBrowserWithUrl = " + url + " fail");
     throw e;
 }
 ```
-## Rule 4: Luôn luôn thows exceptions và catch exceptions throws ra với log.error(described message, exeption) ở cấp cao nhất (thường là tầng controller)
+## Rule 4: Luôn luôn throws exceptions và catch exceptions throws ra với log.error(described message, exception) ở cấp cao nhất (thường là tầng controller)
 Lý do: Lúc này vừa log được exceptions, vừa print stack trace để biết code lỗi chỗ nào
 ```java
 try {

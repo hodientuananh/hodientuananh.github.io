@@ -6,7 +6,7 @@ categories: [ Phượt ]
 image: assets/images/2020-10-31-ta-nang-phan-dung/home.jpg
 ---
 Cung đường Tà Năng - Phan Dũng là cung đường được mệnh danh là cung trekking đẹp nhất miền Nam. Đi cung đường này vào 
-những ngày mưa là một trãi nghiệm khó quên, ngoài những sình lầy cản trở mà cung đường mang lại, còn những vẻ đẹp hùng 
+những ngày mưa là một trải nghiệm khó quên, ngoài những sình lầy cản trở mà cung đường mang lại, còn những vẻ đẹp hùng 
 vĩ của núi rừng hay sự tươi mới của thiên nhiên sau cơn mưa mà chỉ những người đã từng đi mới có thể hiểu được.
 # Xuất phát
 Chúng tôi xuất phát từ Sài Gòn vào chiều thứ 6 sau khi hoàn tất công việc trên công ty, vì toàn là những người đi làm 
@@ -38,10 +38,10 @@ Không ngoa khi nói đây là ngày của những con dốc.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/7.JPG)
 Và ngày của những con suối :).
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/8.JPG)
-Dù đã là 12h giờ trưa, mà trên đỉnh núi vẫn còn sương mù, chúng tôi tưởng tượng như đang lạc giữa những tầng mây và xa 
+Dù đã là 12h trưa, mà trên đỉnh núi vẫn còn sương mù, chúng tôi tưởng tượng như đang lạc giữa những tầng mây và xa 
 xăm là những núi rừng trùng điệp. Không khí lành lạnh miền núi nhưng vì đi ra mồ hôi nhiều nên không cảm thấy lạnh mấy.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/9.JPG)
-Và đã tới nơi đánh giá cột mốc check-in Tà Năng - Phan Dũng. Giờ thì đừng bảo đoàn tôi chưa đặt chân đến đây nhé :).
+Và đã tới nơi đánh dấu cột mốc check-in Tà Năng - Phan Dũng. Giờ thì đừng bảo đoàn tôi chưa đặt chân đến đây nhé :).
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/10.jpg)
 Điều thú vị ở nơi khỉ ho cò gáy này lại có nước giải khát phục vụ tận miệng, không tin được là giá chỉ 30k/ 1 chai, quá 
 rẻ cho công sức người dân đèo rừng lên tận đây để bán nước. Được biết người dân nơi đây sẽ biết trước có đoàn 
@@ -63,19 +63,19 @@ bác sỹ, vậy là có 2 team - ĐH Quốc Gia và ĐH Y, haha.
 Gần chúng tôi có thêm vài đoàn nữa, họ cũng đã lên đèn và dựng trại xong xuôi.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/16.JPG)
 Và còn gì vui hơn là buổi tối quây quần cùng nhau bên ly rượu Phú Lễ ông anh mang từ Sài Gòn lên, chúng tôi nhâm nhi từng 
-miếng thịt nướng trong tiết trời se lạnh miền núi và cùng nhau phiêu theo tiếng nhạc phát ra từ chiếc JPL Charge. Mọi người 
+miếng thịt nướng trong tiết trời se lạnh miền núi và cùng nhau phiêu theo tiếng nhạc phát ra từ chiếc JBL Charge. Mọi người 
 mời nhau từng ly rượu và cà khịa nhau làm cho không khí thật hưng phấn, tôi thấy thời gian trôi qua thật nhanh.
 Sau khi xong buổi tối, chúng tôi lại cùng nhau nghe câu chuyện từ anh trưởng đoàn về những tour anh đã dắt, xem anh trổ tài 
 đoán thằng nào sẽ sinh được con trai hay con gái bằng chiếc nhẫn vàng, buổi tối trôi qua nhẹ nhàng với ly chè ấm nóng và 
 tràng cười giòn giã vì anh đoán hơi trật :)))). Tối đó chúng tôi vào lều lúc 9h và ngủ một mạch tới sáng dưới cơn mưa tầm 
-tã đang rơi rả rít bên ngoài.
+tã đang rơi rả rích bên ngoài.
 # Ngày tiếp theo - Xuống dốc thoai thoải
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/17.jpg)
 Sáng sớm hôm sau chúng tôi được lót dạ bằng ly mỳ thịt bò kho, tiết trời sáng miền núi khá mát mẻ và tôi tự pha cho 
 mình một ly cafe sữa ấm nóng, tận hưởng hương thơm mát rượi của rừng núi sau mưa.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/18.jpg)
 Thu dọn lều trại, đoàn chúng tôi đã sẵn sàng cho một ngày khám phá tiếp theo, dù là mưa tối qua nhưng tôi cảm thấy con 
-đường sẽ bớt gian nan hôm qua vì hôm nay chúng tôi chỉ toàn xuống dốc.
+đường sẽ bớt gian nan hơn hôm qua vì hôm nay chúng tôi chỉ toàn xuống dốc.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/19.JPG)
 Đoạn đường hôm đó khá dễ dàng dù là đoạn leo dốc, đường bằng phẳng và không bị sình lầy nhiều, thế nên hôm đó chúng 
 tôi di chuyển nhanh hơn bình thường.
@@ -90,7 +90,7 @@ vài tấm, hehe.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/23.JPG)
 Vì đoạn đường hôm nay vượt rừng khá dễ nên chúng tôi lại có mặt ở cuối hành trình sau 10 tiếng xuống đồi. Ở cuối chặng 
 đường này, chúng tôi được xe ôm đèo cho 15 km, lần đầu tiên mà tôi biết cảm giác được đèo trong đường rừng với chiếc xe 
-ôm nó ghê tới mức nào, còn ghê hơn mấy trò cảm giác mạnh mà tôi đã từng chơi, nhiều lần cảm giác sắp ngà nhưng vẫn yên 
+ôm nó ghê tới mức nào, còn ghê hơn mấy trò cảm giác mạnh mà tôi đã từng chơi, nhiều lần cảm giác sắp ngã nhưng vẫn yên 
 vị trên xe, sau này được biết nếu một tài xế nào mà làm ngã hành khách sẽ bị tịch thu giấy phép lái xe và không được tham 
 gia tour lần nào nữa, thật khắt khe.
 ![alt text]({{ site.baseurl }}/assets/images/2020-10-31-ta-nang-phan-dung/24.jpg)

@@ -45,17 +45,17 @@ WHERE MI_CODE = 'GIFT_INFO_2020';
     * Dễ dàng thêm/ bớt ngày.
     * Dễ dàng trích xuất ngày/ tháng/ năm.
     * Dễ dàng sort ngày.
-    * Dễ dàng chuyển quan format VARCHAR, ngược lại thì rất khó.
+    * Dễ dàng chuyển qua format VARCHAR, ngược lại thì rất khó.
     * Tiết kiệm memory space.
     * Hiệu năng cao hơn VARCHAR khi số row tăng thêm 2m – 3m.
     * Convention cho developer khác hiểu.
 * 3 rules để có thể handle lệch ngày. [dev.to](https://dev.to/corykeane/3-simple-rules-for-effectively-handling-dates-and-timezones-1pe0)
-    * Rule 1: Luôn giữ code ở backend và thông tin ở database với với chuẩn UTC. Vì đây là giờ chuẩn mà các timezone khác đều tính toán dựa vào nó, những timezone khác là offset time dựa trên UTC.
+    * Rule 1: Luôn giữ code ở backend và thông tin ở database với chuẩn UTC. Vì đây là giờ chuẩn mà các timezone khác đều tính toán dựa vào nó, những timezone khác là offset time dựa trên UTC.
     * Rule 2: Convert datetime cho user ở từng địa phương thông qua frontend, tức là frontend sẽ chuyển từ giờ UTC sang múi giờ địa phương để hiển thị cho khách hàng.
     * Rule 3: Sử dụng thư viện chuẩn để handle (theo chuẩn ISO 8601)
     * Front end: moment.js
     * Backend: java.time.*
-* Chú ý: Theo rule c.i nhưng không assump hệ thống Back end phải chạy theo chuẩn UTC (vì sysadmin có thể thay đổi muí giờ hệ thống thành bất cứ khi nào, hay JVM có thể change timezone bằng cách gọi Timezone.setDefault). [stackoverflow](https://stackoverflow.com/questions/33343893/handling-time-zone-in-web-application)
+* Chú ý: Theo rule c.i nhưng không assume hệ thống Back end phải chạy theo chuẩn UTC (vì sysadmin có thể thay đổi múi giờ hệ thống bất cứ khi nào, hay JVM có thể change timezone bằng cách gọi TimeZone.setDefault). [stackoverflow](https://stackoverflow.com/questions/33343893/handling-time-zone-in-web-application)
 * Một số best practices để handle lệch ngày (cũng theo 3 rules trên). [stackoverflow](https://stackoverflow.com/questions/2532729/daylight-saving-time-and-time-zone-best-practices)
 * Cách get offset time (lệch thời gian so với UTC +00:00) trên Front end. [stackoverflow](https://stackoverflow.com/questions/1091372/getting-the-clients-timezone-offset-in-javascript)
 * Cách Front end bỏ qua offset. [stackoverflow](https://stackoverflow.com/questions/1486476/json-stringify-changes-time-of-date-because-of-utc)
@@ -79,7 +79,7 @@ Lợi ích:
 * Đáp ứng được 2 rules handle.
 * Database không cần thay đổi.
 Đánh đổi:
-* Bất kỳ Front end từ một Việt Nam đều mặc định phải biết rule + 07:00 để theo thời gian chuẩn UTC.
+* Bất kỳ Front end từ Việt Nam đều mặc định phải biết rule + 07:00 để theo thời gian chuẩn UTC.
 * Việc hiển thị ngày request khi nhận thông tin từ server Azure về phải biết – 07:00 để hiển thị cho đúng.
 * Sau này nếu 1 timezone khác tham gia vào chương trình cũng phải hiểu việc thêm bớt offset để theo chuẩn UTC.
 * Rule Back End sẽ bị vi phạm, tức là nếu hệ thống bị thay đổi thành múi giờ khác thì coi như mọi thông tin của database đều vô giá trị. Vì backend giờ sẽ hiểu database ở một múi giờ khác (không còn +00:00).
